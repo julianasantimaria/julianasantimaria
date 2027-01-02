@@ -7,7 +7,7 @@
 
 📫 E-mail: juliana.santimaria2@gmail.com 
 <br/>
-📞 Fone: +351 921 293 207 
+📞 Fone: +34 628 63 00 30 
 <br/>
 <br/>
 
